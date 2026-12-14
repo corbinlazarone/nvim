@@ -12,7 +12,11 @@ return {
   -- names: "kanagawa", "kanagawa-wave", "kanagawa-dragon", "kanagawa-lotus"
   { "rebelot/kanagawa.nvim" },
 
-  -- Rosé Pine — soft, muted, elegant
+  {
+    "AstroNvim/astrotheme",
+    opts = {}, -- makes lazy call require("astrotheme").setup({})
+    -- lazy = false, priority = 1000,  -- add these if it's your main colorscheme
+  },
   -- names: "rose-pine", "rose-pine-moon", "rose-pine-dawn"
   { "rose-pine/neovim", name = "rose-pine" }, -- Nightfox — a whole family of themes in one plugin
   -- names: "nightfox", "duskfox", "nordfox", "terafox", "carbonfox", "dawnfox", "dayfox"
@@ -66,7 +70,7 @@ return {
     priority = 1000,
     config = function()
       vim.o.background = "dark"
-      vim.cmd.colorscheme("vscode")
+      -- vim.cmd.colorscheme("astrodark")
     end,
   },
 }
